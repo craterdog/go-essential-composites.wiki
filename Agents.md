@@ -13,5 +13,5 @@ side bar in the upper right corner [↗️](Home) of this page.
 The following UML diagram shows the `ClassLike` interfaces defined for the agent
 classes.
 
-![UML Class Model](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/AgentClassModel.jpg)
+![UML Class Model](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/AgentClassModel.jpg)
 

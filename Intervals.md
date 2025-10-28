@@ -6,7 +6,7 @@ element values.  The endpoints in the interval may be inclusive or exclusive.
 Because an interval contains a finite number of element values it can be
 interated over.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/IntervalClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/IntervalClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -17,7 +17,7 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/craterdog/go-essential-composites/v8"
 )
 
 func main() {

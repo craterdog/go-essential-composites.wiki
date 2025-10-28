@@ -11,14 +11,14 @@ Each range type also implements the Go `Stringer` interface making logging and
 debugging easier.
 
 An interval range allows the traversal of its values using an
-[iterator](https://github.com/craterdog/go-collection-framework/wiki/Iterators).
+[iterator](https://github.com/craterdog/go-essential-composites/wiki/Iterators).
 
 ### Class Model
 The following UML diagram shows the `ClassLike` interfaces (shown in blue)
 that are defined for each collection class.  The `ClassLike` interfaces define
 the _constructors_ that are used to create new instances of each class type.
 
-![UML Class Model](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/RangesClassModel.jpg)
+![UML Class Model](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/RangesClassModel.jpg)
 
 The `ranges` package itself defines global functions (shown in purple) for
 accessing each class interface.  The global functions are the only concrete

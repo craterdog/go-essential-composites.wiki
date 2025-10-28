@@ -6,7 +6,7 @@ ordering function or a custom ordering function that is specified in the
 constructor. Sets don't allow duplicate values and they support the common
 logical operations.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/SetClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/SetClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -17,7 +17,7 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/craterdog/go-collection-framework/v8"
+	fra "github.com/craterdog/go-essential-composites/v8"
 )
 
 func main() {

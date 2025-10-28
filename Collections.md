@@ -21,7 +21,7 @@ Each collection type also allows the
 [traversal](https://github.com/craterdog/go-missing-utilities/wiki/Iterators)
 of its values.
 
-![Sequence](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Sequence.jpg)
+![Sequence](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/Sequence.jpg)
 
 ### Ordinal Based Indexing
 One could argue that _cardinal_ (quantitative: 0, 1, 2, etc.) based indices
@@ -35,7 +35,7 @@ and reserved the value 0 for an invalid index instead of -1. Alas, that is all
 Regardless of where you stand on this debate, we think you will find our
 approach to indexing very intuitive and easy to use.
 
-![Indices](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Indices.jpg)
+![Indices](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/Indices.jpg)
 
 The various interfaces for the collection types provided by this framework
 support both _positive_ and _negative_ indices. And since they are ordinal
@@ -47,7 +47,7 @@ value.
 The following flowchart helps you determine which type of collection will best
 suit your programming needs.
 
-![Flow Chart](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/FlowChart.jpg)
+![Flow Chart](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/FlowChart.jpg)
 
 To view the details of a particular collection type click on links listed in the
 side bar in the upper right corner [↗️](Home) of this page.
@@ -56,5 +56,5 @@ side bar in the upper right corner [↗️](Home) of this page.
 The following UML diagram shows the `ClassLike` interfaces defined for the
 collection classes.
 
-![UML Class Model](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/CollectionClassModel.jpg)
+![UML Class Model](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/CollectionClassModel.jpg)
 

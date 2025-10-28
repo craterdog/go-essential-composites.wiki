@@ -6,7 +6,7 @@ string values.  The endpoints in the spectrum may be inclusive or exclusive.
 Because a spectrum contains an infinite number of string values it cannot be
 interated over.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/SpectrumClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/SpectrumClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -17,7 +17,7 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/craterdog/go-essential-composites/v8"
 )
 
 func main() {

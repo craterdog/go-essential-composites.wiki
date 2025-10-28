@@ -5,7 +5,7 @@ A `Collator[Value]` is an agent that can be used to compare two generic values
 for equality or ranking order.  The collator may be configured to limit
 recursive comparisions to a specific maximum depth.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/AgentClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/AgentClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the use
@@ -16,7 +16,7 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/craterdog/go-collection-framework/v8"
+	fra "github.com/craterdog/go-essential-composites/v8"
 )
 
 func main() {

@@ -6,7 +6,7 @@ continuous element values.  The endpoints in the continuum may be inclusive or
 exclusive.  Because a continuum contains an infinite number of element values it
 cannot be interated over.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/ContinuumClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/ContinuumClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -17,7 +17,7 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/craterdog/go-essential-composites/v8"
 )
 
 func main() {
