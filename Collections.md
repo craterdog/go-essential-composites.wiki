@@ -14,11 +14,11 @@ The collection types are more intuitive and easier to use than the low level
 intrinsic Go `array`, `slice` and `map` types.  Each collection type implements
 the Go `Stringer` interface making logging and debugging easier.  They do this
 using the formatting functions defined in the
-[go-missing-utilities](https://github.com/craterdog/go-missing-utilities/wiki)
+[go-essential-utilities](https://github.com/craterdog/go-essential-utilities/wiki)
 module.
 
 Each collection type also allows the
-[traversal](https://github.com/craterdog/go-missing-utilities/wiki/Iterators)
+[traversal](https://github.com/craterdog/go-essential-utilities/wiki/Iterators)
 of its values.
 
 ![Sequence](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/Sequence.jpg)
