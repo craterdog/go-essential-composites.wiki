@@ -13,9 +13,12 @@ To view the details of a particular collection type, or any of the agents used
 by the collections, click on links listed in the side bar in the upper right
 corner [↗️](Home) of this page.
 
-### UML Module Interface
-The following UML diagram shows the constructors defined for the collection
-classes and agents that make up this module.
+### Module Interface
+The following UML diagram shows the public constructor functions defined for
+each package contained in the module.
 
-![UML Module Class Model](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/ModuleClassModel.jpg)
+![UML Module Constructor Functions](https://raw.githubusercontent.com/wiki/craterdog/go-essential-composites/docs/images/ModuleConstructorFunctions.jpg)
 
+The module interface exports these functions as a way to promote the class
+constructors—defined in each package—to the module level as universal
+constructor functions making them easier to use.
