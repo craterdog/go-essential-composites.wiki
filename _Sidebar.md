@@ -9,9 +9,9 @@
    * [Stacks](Stacks)
    * [Queues](Queues)
 * Ranges
-   * [Continuums](Continuums)
    * [Intervals](Intervals)
    * [Spectrums](Spectrums)
+   * [Continuums](Continuums)
 * Agents
    * [Collators](Collators)
    * [Sorters](Sorters)
