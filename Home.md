@@ -13,6 +13,9 @@ To view the details of a particular collection type, or any of the agents used
 by the collections, click on links listed in the side bar in the upper right
 corner [↗️](Home) of this page.
 
+Each of the classes defined in these packages is defined using the Crater Dog
+Coding Conventions found [here](https://github.com/craterdog/go-development-tools/wiki/Coding-Conventions).
+
 ### Module Interface
 The following UML diagram shows the public constructor functions defined for
 each package contained in the module.
