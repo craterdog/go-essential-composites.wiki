@@ -47,3 +47,4 @@ func main() {
 	fmt.Println(versions)
 }
 ```
+[Try it out in the Go Playground...]()

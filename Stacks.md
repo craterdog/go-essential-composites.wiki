@@ -52,35 +52,4 @@ func main() {
 	fmt.Println()
 }
 ```
-The resulting output is:
-```
-The empty stack: &[ ](*stack_[string])
-
-The stack with one value on it: &[
-    "foo"
-](*stack_[string])
-
-The stack with two values on it: &[
-    "bar"
-    "foo"
-](*stack_[string])
-
-The stack with three values on it: &[
-    "baz"
-    "bar"
-    "foo"
-](*stack_[string])
-
-The top value was: baz
-
-The stack with only two values on it: &[
-    "bar"
-    "foo"
-](*stack_[string])
-
-The stack with no more values on it: &[ ](*stack_[string])
-
-The stack is now empty? true
-
-```
-[Try it out in the Go Playground...](https://go.dev/play/p/_wTGtyj_Mbm)
+[Try it out in the Go Playground...]()

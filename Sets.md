@@ -56,46 +56,4 @@ func main() {
 	fmt.Println()
 }
 ```
-The resulting output is:
-```
-The first set is: &[
-    "alpha"
-    "beta"
-    "gamma"
-](*set_[string])
-
-The second set is: &[
-    "beta"
-    "delta"
-    "gamma"
-](*set_[string])
-
-The union of the two sets is: &[
-    "alpha"
-    "beta"
-    "delta"
-    "gamma"
-](*set_[string])
-
-The first set minus the second set is: &[
-    "alpha"
-](*set_[string])
-
-The intersection of the two sets is: &[
-    "beta"
-    "gamma"
-](*set_[string])
-
-The exclusion of the two sets is: &[
-    "alpha"
-    "delta"
-](*set_[string])
-
-Adding an existing value to a set does not change it: &[
-    "alpha"
-    "beta"
-    "gamma"
-](*set_[string])
-
-```
-[Try it out in the Go Playground...](https://go.dev/play/p/QKe7T_YZHUL)
+[Try it out in the Go Playground...]()

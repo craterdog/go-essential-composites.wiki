@@ -50,14 +50,4 @@ func main() {
 	fmt.Println()
 }
 ```
-The resulting output is:
-```
-The first and second strings are equal: false
-The first string is ranked before the second strings: true
-
-The first and second arrays are equal: false
-The first array is ranked before the second array: true
-
-```
-
-[Try it out in the Go Playground...](https://go.dev/play/p/1Qs5pYYWwaq)
+[Try it out in the Go Playground...]()

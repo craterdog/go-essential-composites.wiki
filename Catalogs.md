@@ -67,58 +67,7 @@ func main() {
 	fmt.Println()
 }
 ```
-The resulting output is:
-```
-The initialized catalog: &[
-    "bar": 2
-    "baz": 3
-    "foo": 1
-](*catalog_[string,int64])
-
-The updated catalog: &[
-    "bar": 2
-    "baz": 3
-    "foo": 1
-    "fuz": 4
-](*catalog_[string,int64])
-
-The sorted catalog: &[
-    "bar": 2
-    "baz": 3
-    "foo": 1
-    "fuz": 4
-](*catalog_[string,int64])
-
-The keys for the catalog: &[
-    "bar"
-    "baz"
-    "foo"
-    "fuz"
-](*list_[string])
-
-The reversed catalog: &[
-    "fuz": 4
-    "foo": 1
-    "baz": 3
-    "bar": 2
-](*catalog_[string,int64])
-
-The value for the "bar" key is 2
-
-The smaller catalog: &[
-    "fuz": 4
-    "baz": 3
-    "bar": 2
-](*catalog_[string,int64])
-
-The updated catalog: &[
-    "fuz": 4
-    "baz": 5
-    "bar": 2
-](*catalog_[string,int64])
-
-```
 ⚠️  Note that because the intrinsic Go `map` data type is nondeterministic the
 key-value pairs in a map were sorted before being added to the initial catalog.
 
-[Try it out in the Go Playground...](https://go.dev/play/p/ZUmiAyIgFyb)
+[Try it out in the Go Playground...]()

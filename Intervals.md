@@ -63,3 +63,4 @@ func main() {
 	}
 }
 ```
+[Try it out in the Go Playground...]()

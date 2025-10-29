@@ -72,19 +72,7 @@ func main() {
 	fmt.Println()
 }
 ```
-The resulting output is:
-```
-The initial ordering of the values: [alpha beta gamma delta]
+⚠️  Note that the order of the shuffled array will likely be different each time
+the example is run.
 
-The values in alphabetical order: [alpha beta delta gamma]
-
-The values in reverse order: [gamma delta beta alpha]
-
-The values in random order: [beta alpha delta gamma]
-
-The values in custom order: [gamma delta beta alpha]
-
-```
-⚠️  Note that the order of the shuffled array may not match the example output.
-
-[Try it out in the Go Playground...](https://go.dev/play/p/Ey2k3ESAhL7)
+[Try it out in the Go Playground...]()
