@@ -12098,9 +12098,9 @@
 											},
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
-											"left": 254.4755859375,
+											"left": 252.1650390625,
 											"top": 205,
-											"width": 34.0615234375,
+											"width": 36.3720703125,
 											"height": 13,
 											"text": "V: any",
 											"horizontalAlignment": 0
@@ -12108,9 +12108,9 @@
 									],
 									"fillColor": "#e2e2e2",
 									"font": "Arial;13;0",
-									"left": 249.4755859375,
+									"left": 247.1650390625,
 									"top": 200,
-									"width": 44.0615234375,
+									"width": 46.3720703125,
 									"height": 23
 								}
 							],
@@ -12137,289 +12137,6 @@
 							},
 							"templateParameterCompartment": {
 								"$ref": "AAAAAAGMeYS9VE7tPnY="
-							}
-						},
-						{
-							"_type": "UMLInterfaceView",
-							"_id": "AAAAAAGTwXhkPy5G+xY=",
-							"_parent": {
-								"$ref": "AAAAAAGMeYS9VE7fmM8="
-							},
-							"model": {
-								"$ref": "AAAAAAGTwXWVUEawY2w="
-							},
-							"subViews": [
-								{
-									"_type": "UMLNameCompartmentView",
-									"_id": "AAAAAAGTwXhkQC5HqoI=",
-									"_parent": {
-										"$ref": "AAAAAAGTwXhkPy5G+xY="
-									},
-									"model": {
-										"$ref": "AAAAAAGTwXWVUEawY2w="
-									},
-									"subViews": [
-										{
-											"_type": "LabelView",
-											"_id": "AAAAAAGTwXhkQC5IpUk=",
-											"_parent": {
-												"$ref": "AAAAAAGTwXhkQC5HqoI="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 701,
-											"top": 223,
-											"width": 127,
-											"height": 13,
-											"text": "«interface»"
-										},
-										{
-											"_type": "LabelView",
-											"_id": "AAAAAAGTwXhkQC5JSSw=",
-											"_parent": {
-												"$ref": "AAAAAAGTwXhkQC5HqoI="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;3",
-											"left": 701,
-											"top": 238,
-											"width": 127,
-											"height": 13,
-											"text": "Lifo[V]"
-										},
-										{
-											"_type": "LabelView",
-											"_id": "AAAAAAGTwXhkQC5KX00=",
-											"_parent": {
-												"$ref": "AAAAAAGTwXhkQC5HqoI="
-											},
-											"visible": false,
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 228,
-											"top": 188,
-											"width": 176.99169921875,
-											"height": 13,
-											"text": "(from Collections Class Model)"
-										},
-										{
-											"_type": "LabelView",
-											"_id": "AAAAAAGTwXhkQC5LHB0=",
-											"_parent": {
-												"$ref": "AAAAAAGTwXhkQC5HqoI="
-											},
-											"visible": false,
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 228,
-											"top": 188,
-											"height": 13,
-											"horizontalAlignment": 1
-										}
-									],
-									"fillColor": "#e2e2e2",
-									"font": "Arial;13;0",
-									"left": 696,
-									"top": 218,
-									"width": 137,
-									"height": 38,
-									"stereotypeLabel": {
-										"$ref": "AAAAAAGTwXhkQC5IpUk="
-									},
-									"nameLabel": {
-										"$ref": "AAAAAAGTwXhkQC5JSSw="
-									},
-									"namespaceLabel": {
-										"$ref": "AAAAAAGTwXhkQC5KX00="
-									},
-									"propertyLabel": {
-										"$ref": "AAAAAAGTwXhkQC5LHB0="
-									}
-								},
-								{
-									"_type": "UMLAttributeCompartmentView",
-									"_id": "AAAAAAGTwXhkQC5M4g0=",
-									"_parent": {
-										"$ref": "AAAAAAGTwXhkPy5G+xY="
-									},
-									"model": {
-										"$ref": "AAAAAAGTwXWVUEawY2w="
-									},
-									"visible": false,
-									"fillColor": "#e2e2e2",
-									"font": "Arial;13;0",
-									"left": 114,
-									"top": 94,
-									"width": 10,
-									"height": 10
-								},
-								{
-									"_type": "UMLOperationCompartmentView",
-									"_id": "AAAAAAGTwXhkQC5NgD0=",
-									"_parent": {
-										"$ref": "AAAAAAGTwXhkPy5G+xY="
-									},
-									"model": {
-										"$ref": "AAAAAAGTwXWVUEawY2w="
-									},
-									"subViews": [
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGTwXhkRy5sGVk=",
-											"_parent": {
-												"$ref": "AAAAAAGTwXhkQC5NgD0="
-											},
-											"model": {
-												"$ref": "AAAAAAGTwXWVUEaynjA="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;2",
-											"left": 701,
-											"top": 261,
-											"width": 141,
-											"height": 13,
-											"text": "+AddValue(value: V)",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGYhE7rwwuq6yc=",
-											"_parent": {
-												"$ref": "AAAAAAGTwXhkQC5NgD0="
-											},
-											"model": {
-												"$ref": "AAAAAAGYhE6UCAukX54="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;2",
-											"left": 701,
-											"top": 276,
-											"width": 141,
-											"height": 13,
-											"text": "+GetLast(): V",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGTwXhkRy5y2OE=",
-											"_parent": {
-												"$ref": "AAAAAAGTwXhkQC5NgD0="
-											},
-											"model": {
-												"$ref": "AAAAAAGTwXcfUkbm7lA="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;2",
-											"left": 701,
-											"top": 291,
-											"width": 141,
-											"height": 13,
-											"text": "+RemoveLast(): V",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGTwXhkRy5vJgw=",
-											"_parent": {
-												"$ref": "AAAAAAGTwXhkQC5NgD0="
-											},
-											"model": {
-												"$ref": "AAAAAAGTwXWVUEa0rjo="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;2",
-											"left": 701,
-											"top": 306,
-											"width": 141,
-											"height": 13,
-											"text": "+RemoveAll()",
-											"horizontalAlignment": 0
-										}
-									],
-									"fillColor": "#e2e2e2",
-									"font": "Arial;13;0",
-									"left": 696,
-									"top": 256,
-									"width": 151,
-									"height": 68
-								},
-								{
-									"_type": "UMLReceptionCompartmentView",
-									"_id": "AAAAAAGTwXhkQC5ONc0=",
-									"_parent": {
-										"$ref": "AAAAAAGTwXhkPy5G+xY="
-									},
-									"model": {
-										"$ref": "AAAAAAGTwXWVUEawY2w="
-									},
-									"visible": false,
-									"fillColor": "#e2e2e2",
-									"font": "Arial;13;0",
-									"left": 114,
-									"top": 94,
-									"width": 10,
-									"height": 10
-								},
-								{
-									"_type": "UMLTemplateParameterCompartmentView",
-									"_id": "AAAAAAGTwXhkQC5PVt8=",
-									"_parent": {
-										"$ref": "AAAAAAGTwXhkPy5G+xY="
-									},
-									"model": {
-										"$ref": "AAAAAAGTwXWVUEawY2w="
-									},
-									"subViews": [
-										{
-											"_type": "UMLTemplateParameterView",
-											"_id": "AAAAAAGTwXhkSC51qrA=",
-											"_parent": {
-												"$ref": "AAAAAAGTwXhkQC5PVt8="
-											},
-											"model": {
-												"$ref": "AAAAAAGTwXWVUEaxhO0="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 816.9384765625,
-											"top": 205,
-											"width": 34.0615234375,
-											"height": 13,
-											"text": "V: any",
-											"horizontalAlignment": 0
-										}
-									],
-									"fillColor": "#e2e2e2",
-									"font": "Arial;13;0",
-									"left": 811.9384765625,
-									"top": 200,
-									"width": 44.0615234375,
-									"height": 23
-								}
-							],
-							"fillColor": "#e2e2e2",
-							"font": "Arial;13;0",
-							"containerChangeable": true,
-							"left": 696,
-							"top": 200,
-							"width": 161,
-							"height": 124,
-							"stereotypeDisplay": "decoration-label",
-							"nameCompartment": {
-								"$ref": "AAAAAAGTwXhkQC5HqoI="
-							},
-							"suppressAttributes": true,
-							"attributeCompartment": {
-								"$ref": "AAAAAAGTwXhkQC5M4g0="
-							},
-							"operationCompartment": {
-								"$ref": "AAAAAAGTwXhkQC5NgD0="
-							},
-							"receptionCompartment": {
-								"$ref": "AAAAAAGTwXhkQC5ONc0="
-							},
-							"templateParameterCompartment": {
-								"$ref": "AAAAAAGTwXhkQC5PVt8="
 							}
 						},
 						{
@@ -12482,7 +12199,7 @@
 											"font": "Arial;13;0",
 											"left": 381,
 											"top": 223,
-											"width": 207,
+											"width": 187.6953125,
 											"height": 13,
 											"text": "«interface»"
 										},
@@ -12496,7 +12213,7 @@
 											"font": "Arial;13;3",
 											"left": 381,
 											"top": 238,
-											"width": 207,
+											"width": 187.6953125,
 											"height": 13,
 											"text": "StackLike[V]"
 										},
@@ -12534,7 +12251,7 @@
 									"font": "Arial;13;0",
 									"left": 376,
 									"top": 218,
-									"width": 217,
+									"width": 197.6953125,
 									"height": 38,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGUFEylX/t9dGE="
@@ -12589,7 +12306,7 @@
 											"font": "Arial;13;2",
 											"left": 381,
 											"top": 261,
-											"width": 221,
+											"width": 201.6953125,
 											"height": 13,
 											"text": "+GetClass(): StackClassLike[V]",
 											"horizontalAlignment": 0
@@ -12607,9 +12324,81 @@
 											"font": "Arial;13;2",
 											"left": 381,
 											"top": 276,
-											"width": 221,
+											"width": 201.6953125,
 											"height": 13,
 											"text": "+GetCapacity(): uint",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGaal46XBi9jKo=",
+											"_parent": {
+												"$ref": "AAAAAAGUFEylX/uCgeg="
+											},
+											"model": {
+												"$ref": "AAAAAAGTwXWVUEaynjA="
+											},
+											"fillColor": "#d8ffd8",
+											"font": "Arial;13;2",
+											"left": 381,
+											"top": 291,
+											"width": 201.6953125,
+											"height": 13,
+											"text": "+AddValue(value: V)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGaal46XBjAfdM=",
+											"_parent": {
+												"$ref": "AAAAAAGUFEylX/uCgeg="
+											},
+											"model": {
+												"$ref": "AAAAAAGYhE6UCAukX54="
+											},
+											"fillColor": "#d8ffd8",
+											"font": "Arial;13;2",
+											"left": 381,
+											"top": 306,
+											"width": 201.6953125,
+											"height": 13,
+											"text": "+GetLast(): V",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGaal46XRjGQ2s=",
+											"_parent": {
+												"$ref": "AAAAAAGUFEylX/uCgeg="
+											},
+											"model": {
+												"$ref": "AAAAAAGTwXcfUkbm7lA="
+											},
+											"fillColor": "#d8ffd8",
+											"font": "Arial;13;2",
+											"left": 381,
+											"top": 321,
+											"width": 201.6953125,
+											"height": 13,
+											"text": "+RemoveLast(): V",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGaal46XRjD7oE=",
+											"_parent": {
+												"$ref": "AAAAAAGUFEylX/uCgeg="
+											},
+											"model": {
+												"$ref": "AAAAAAGTwXWVUEa0rjo="
+											},
+											"fillColor": "#d8ffd8",
+											"font": "Arial;13;2",
+											"left": 381,
+											"top": 336,
+											"width": 201.6953125,
+											"height": 13,
+											"text": "+RemoveAll()",
 											"horizontalAlignment": 0
 										}
 									],
@@ -12617,8 +12406,8 @@
 									"font": "Arial;13;0",
 									"left": 376,
 									"top": 256,
-									"width": 231,
-									"height": 38
+									"width": 211.6953125,
+									"height": 98
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -12658,9 +12447,9 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;0",
-											"left": 576.9384765625,
+											"left": 555.3232421875,
 											"top": 205,
-											"width": 34.0615234375,
+											"width": 36.3720703125,
 											"height": 13,
 											"text": "V: any",
 											"horizontalAlignment": 0
@@ -12668,9 +12457,9 @@
 									],
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": 571.9384765625,
+									"left": 550.3232421875,
 									"top": 200,
-									"width": 44.0615234375,
+									"width": 46.3720703125,
 									"height": 23
 								}
 							],
@@ -12679,8 +12468,8 @@
 							"containerChangeable": true,
 							"left": 376,
 							"top": 200,
-							"width": 241,
-							"height": 94,
+							"width": 221.6953125,
+							"height": 154,
 							"stereotypeDisplay": "decoration-label",
 							"nameCompartment": {
 								"$ref": "AAAAAAGUFEylXvt8QvA="
@@ -12790,99 +12579,6 @@
 							},
 							"propertyLabel": {
 								"$ref": "AAAAAAGUFE1m7vu0Xc8="
-							}
-						},
-						{
-							"_type": "UMLInterfaceRealizationView",
-							"_id": "AAAAAAGUFE1tEvvCWPM=",
-							"_parent": {
-								"$ref": "AAAAAAGMeYS9VE7fmM8="
-							},
-							"model": {
-								"$ref": "AAAAAAGUFE1tEvvBCPM="
-							},
-							"subViews": [
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGUFE1tEvvDVvY=",
-									"_parent": {
-										"$ref": "AAAAAAGUFE1tEvvCWPM="
-									},
-									"model": {
-										"$ref": "AAAAAAGUFE1tEvvBCPM="
-									},
-									"visible": false,
-									"font": "Arial;13;0",
-									"left": 656,
-									"top": 235,
-									"height": 13,
-									"alpha": 1.5707963267948966,
-									"distance": 15,
-									"hostEdge": {
-										"$ref": "AAAAAAGUFE1tEvvCWPM="
-									},
-									"edgePosition": 1
-								},
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGUFE1tEvvETQw=",
-									"_parent": {
-										"$ref": "AAAAAAGUFE1tEvvCWPM="
-									},
-									"model": {
-										"$ref": "AAAAAAGUFE1tEvvBCPM="
-									},
-									"visible": null,
-									"font": "Arial;13;0",
-									"left": 656,
-									"top": 220,
-									"height": 13,
-									"alpha": 1.5707963267948966,
-									"distance": 30,
-									"hostEdge": {
-										"$ref": "AAAAAAGUFE1tEvvCWPM="
-									},
-									"edgePosition": 1
-								},
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGUFE1tEvvF2sU=",
-									"_parent": {
-										"$ref": "AAAAAAGUFE1tEvvCWPM="
-									},
-									"model": {
-										"$ref": "AAAAAAGUFE1tEvvBCPM="
-									},
-									"visible": false,
-									"font": "Arial;13;0",
-									"left": 656,
-									"top": 265,
-									"height": 13,
-									"alpha": -1.5707963267948966,
-									"distance": 15,
-									"hostEdge": {
-										"$ref": "AAAAAAGUFE1tEvvCWPM="
-									},
-									"edgePosition": 1
-								}
-							],
-							"font": "Arial;13;0",
-							"head": {
-								"$ref": "AAAAAAGTwXhkPy5G+xY="
-							},
-							"tail": {
-								"$ref": "AAAAAAGUFEylXvt7ovQ="
-							},
-							"points": "616:256;696:256",
-							"showVisibility": true,
-							"nameLabel": {
-								"$ref": "AAAAAAGUFE1tEvvDVvY="
-							},
-							"stereotypeLabel": {
-								"$ref": "AAAAAAGUFE1tEvvETQw="
-							},
-							"propertyLabel": {
-								"$ref": "AAAAAAGUFE1tEvvF2sU="
 							}
 						},
 						{
@@ -13131,9 +12827,9 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
-											"left": 629.9970703125,
+											"left": 627.6865234375,
 											"top": 21,
-											"width": 34.0615234375,
+											"width": 36.3720703125,
 											"height": 13,
 											"text": "V: any",
 											"horizontalAlignment": 0
@@ -13141,9 +12837,9 @@
 									],
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 624.9970703125,
+									"left": 622.6865234375,
 									"top": 16,
-									"width": 44.0615234375,
+									"width": 46.3720703125,
 									"height": 23
 								}
 							],
@@ -13793,9 +13489,9 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;0",
-											"left": 264.9384765625,
+											"left": 262.6279296875,
 											"top": 389,
-											"width": 34.0615234375,
+											"width": 36.3720703125,
 											"height": 13,
 											"text": "V: any",
 											"horizontalAlignment": 0
@@ -13803,9 +13499,9 @@
 									],
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": 259.9384765625,
+									"left": 257.6279296875,
 									"top": 384,
-									"width": 44.0615234375,
+									"width": 46.3720703125,
 									"height": 23
 								}
 							],
@@ -13939,289 +13635,6 @@
 					"name": "QueueClassModel",
 					"ownedViews": [
 						{
-							"_type": "UMLInterfaceView",
-							"_id": "AAAAAAGMvVwgIK3deLw=",
-							"_parent": {
-								"$ref": "AAAAAAGMeZuwQFK6h84="
-							},
-							"model": {
-								"$ref": "AAAAAAGMvVkIYa1My8o="
-							},
-							"subViews": [
-								{
-									"_type": "UMLNameCompartmentView",
-									"_id": "AAAAAAGMvVwgIK3eLEY=",
-									"_parent": {
-										"$ref": "AAAAAAGMvVwgIK3deLw="
-									},
-									"model": {
-										"$ref": "AAAAAAGMvVkIYa1My8o="
-									},
-									"subViews": [
-										{
-											"_type": "LabelView",
-											"_id": "AAAAAAGMvVwgIK3f8sI=",
-											"_parent": {
-												"$ref": "AAAAAAGMvVwgIK3eLEY="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 541,
-											"top": 215,
-											"width": 238.0576171875,
-											"height": 13,
-											"text": "«interface»"
-										},
-										{
-											"_type": "LabelView",
-											"_id": "AAAAAAGMvVwgIK3gt6Y=",
-											"_parent": {
-												"$ref": "AAAAAAGMvVwgIK3eLEY="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;3",
-											"left": 541,
-											"top": 230,
-											"width": 238.0576171875,
-											"height": 13,
-											"text": "Fifo[V]"
-										},
-										{
-											"_type": "LabelView",
-											"_id": "AAAAAAGMvVwgIK3h+N8=",
-											"_parent": {
-												"$ref": "AAAAAAGMvVwgIK3eLEY="
-											},
-											"visible": false,
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": -148,
-											"top": -65,
-											"width": 176.99169921875,
-											"height": 13,
-											"text": "(from Collections Class Model)"
-										},
-										{
-											"_type": "LabelView",
-											"_id": "AAAAAAGMvVwgIK3i7UI=",
-											"_parent": {
-												"$ref": "AAAAAAGMvVwgIK3eLEY="
-											},
-											"visible": false,
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": -148,
-											"top": -65,
-											"height": 13,
-											"horizontalAlignment": 1
-										}
-									],
-									"fillColor": "#e2e2e2",
-									"font": "Arial;13;0",
-									"left": 536,
-									"top": 210,
-									"width": 248.0576171875,
-									"height": 38,
-									"stereotypeLabel": {
-										"$ref": "AAAAAAGMvVwgIK3f8sI="
-									},
-									"nameLabel": {
-										"$ref": "AAAAAAGMvVwgIK3gt6Y="
-									},
-									"namespaceLabel": {
-										"$ref": "AAAAAAGMvVwgIK3h+N8="
-									},
-									"propertyLabel": {
-										"$ref": "AAAAAAGMvVwgIK3i7UI="
-									}
-								},
-								{
-									"_type": "UMLAttributeCompartmentView",
-									"_id": "AAAAAAGMvVwgIK3j8wI=",
-									"_parent": {
-										"$ref": "AAAAAAGMvVwgIK3deLw="
-									},
-									"model": {
-										"$ref": "AAAAAAGMvVkIYa1My8o="
-									},
-									"visible": false,
-									"fillColor": "#e2e2e2",
-									"font": "Arial;13;0",
-									"left": -135,
-									"top": 91,
-									"width": 10,
-									"height": 10
-								},
-								{
-									"_type": "UMLOperationCompartmentView",
-									"_id": "AAAAAAGMvVwgIK3kD7A=",
-									"_parent": {
-										"$ref": "AAAAAAGMvVwgIK3deLw="
-									},
-									"model": {
-										"$ref": "AAAAAAGMvVkIYa1My8o="
-									},
-									"subViews": [
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGMvVwgIK3lcTc=",
-											"_parent": {
-												"$ref": "AAAAAAGMvVwgIK3kD7A="
-											},
-											"model": {
-												"$ref": "AAAAAAGMvVluKa1SUF4="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;2",
-											"left": 541,
-											"top": 253,
-											"width": 252.0576171875,
-											"height": 13,
-											"text": "+AddValue(value: V)",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGMwKSHe9D/bMw=",
-											"_parent": {
-												"$ref": "AAAAAAGMvVwgIK3kD7A="
-											},
-											"model": {
-												"$ref": "AAAAAAGMwKPSoNDtgRw="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;2",
-											"left": 541,
-											"top": 268,
-											"width": 252.0576171875,
-											"height": 13,
-											"text": "+RemoveAll()",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGTwX60Ai6s5EQ=",
-											"_parent": {
-												"$ref": "AAAAAAGMvVwgIK3kD7A="
-											},
-											"model": {
-												"$ref": "AAAAAAGTwX6z9i6lRuA="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;2",
-											"left": 541,
-											"top": 283,
-											"width": 252.0576171875,
-											"height": 13,
-											"text": "+RemoveFirst(out value: V, out ok: bool)",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGXW+i9Mdco4aQ=",
-											"_parent": {
-												"$ref": "AAAAAAGMvVwgIK3kD7A="
-											},
-											"model": {
-												"$ref": "AAAAAAGXW3+25L+Kp5A="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;2",
-											"left": 541,
-											"top": 298,
-											"width": 252.0576171875,
-											"height": 13,
-											"text": "+CloseChannel()",
-											"horizontalAlignment": 0
-										}
-									],
-									"fillColor": "#e2e2e2",
-									"font": "Arial;13;0",
-									"left": 536,
-									"top": 248,
-									"width": 262.0576171875,
-									"height": 68
-								},
-								{
-									"_type": "UMLReceptionCompartmentView",
-									"_id": "AAAAAAGMvVwgIK3nbKU=",
-									"_parent": {
-										"$ref": "AAAAAAGMvVwgIK3deLw="
-									},
-									"model": {
-										"$ref": "AAAAAAGMvVkIYa1My8o="
-									},
-									"visible": false,
-									"fillColor": "#e2e2e2",
-									"font": "Arial;13;0",
-									"left": -135,
-									"top": 91,
-									"width": 10,
-									"height": 10
-								},
-								{
-									"_type": "UMLTemplateParameterCompartmentView",
-									"_id": "AAAAAAGMvVwgIK3ob2k=",
-									"_parent": {
-										"$ref": "AAAAAAGMvVwgIK3deLw="
-									},
-									"model": {
-										"$ref": "AAAAAAGMvVkIYa1My8o="
-									},
-									"subViews": [
-										{
-											"_type": "UMLTemplateParameterView",
-											"_id": "AAAAAAGMvVwgIK3p1lI=",
-											"_parent": {
-												"$ref": "AAAAAAGMvVwgIK3ob2k="
-											},
-											"model": {
-												"$ref": "AAAAAAGMvVqBC62QyfI="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 767.99609375,
-											"top": 197,
-											"width": 34.0615234375,
-											"height": 13,
-											"text": "V: any",
-											"horizontalAlignment": 0
-										}
-									],
-									"fillColor": "#e2e2e2",
-									"font": "Arial;13;0",
-									"left": 762.99609375,
-									"top": 192,
-									"width": 44.0615234375,
-									"height": 23
-								}
-							],
-							"fillColor": "#e2e2e2",
-							"font": "Arial;13;0",
-							"containerChangeable": true,
-							"left": 536,
-							"top": 192,
-							"width": 272.0576171875,
-							"height": 124,
-							"stereotypeDisplay": "decoration-label",
-							"nameCompartment": {
-								"$ref": "AAAAAAGMvVwgIK3eLEY="
-							},
-							"suppressAttributes": true,
-							"attributeCompartment": {
-								"$ref": "AAAAAAGMvVwgIK3j8wI="
-							},
-							"operationCompartment": {
-								"$ref": "AAAAAAGMvVwgIK3kD7A="
-							},
-							"receptionCompartment": {
-								"$ref": "AAAAAAGMvVwgIK3nbKU="
-							},
-							"templateParameterCompartment": {
-								"$ref": "AAAAAAGMvVwgIK3ob2k="
-							}
-						},
-						{
 							"_type": "UMLTextBoxView",
 							"_id": "AAAAAAGUFEWWTvrnOPg=",
 							"_parent": {
@@ -14279,9 +13692,9 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;0",
-											"left": 229,
+											"left": 349,
 											"top": 231,
-											"width": 215,
+											"width": 239,
 											"height": 13,
 											"text": "«interface»"
 										},
@@ -14293,9 +13706,9 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;3",
-											"left": 229,
+											"left": 349,
 											"top": 246,
-											"width": 215,
+											"width": 239,
 											"height": 13,
 											"text": "QueueLike[V]"
 										},
@@ -14308,7 +13721,7 @@
 											"visible": false,
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;0",
-											"left": -308,
+											"left": -68,
 											"top": -76,
 											"width": 176.99169921875,
 											"height": 13,
@@ -14323,7 +13736,7 @@
 											"visible": false,
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;0",
-											"left": -308,
+											"left": -68,
 											"top": -76,
 											"height": 13,
 											"horizontalAlignment": 1
@@ -14331,9 +13744,9 @@
 									],
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": 224,
+									"left": 344,
 									"top": 226,
-									"width": 225,
+									"width": 249,
 									"height": 38,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGUFFA4JvvcID8="
@@ -14360,7 +13773,7 @@
 									"visible": false,
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": -154,
+									"left": -34,
 									"top": -38,
 									"width": 10,
 									"height": 10
@@ -14386,9 +13799,9 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 229,
+											"left": 349,
 											"top": 269,
-											"width": 229,
+											"width": 253,
 											"height": 13,
 											"text": "+GetClass(): QueueClassLike[V]",
 											"horizontalAlignment": 0
@@ -14404,20 +13817,92 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 229,
+											"left": 349,
 											"top": 284,
-											"width": 229,
+											"width": 253,
 											"height": 13,
 											"text": "+GetCapacity(): uint",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGaalwEzBOHkOs=",
+											"_parent": {
+												"$ref": "AAAAAAGUFFA4JvvhHWo="
+											},
+											"model": {
+												"$ref": "AAAAAAGMvVluKa1SUF4="
+											},
+											"fillColor": "#d8ffd8",
+											"font": "Arial;13;2",
+											"left": 349,
+											"top": 299,
+											"width": 253,
+											"height": 13,
+											"text": "+AddValue(value: V)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGaalxOCxOuLvg=",
+											"_parent": {
+												"$ref": "AAAAAAGUFFA4JvvhHWo="
+											},
+											"model": {
+												"$ref": "AAAAAAGTwX6z9i6lRuA="
+											},
+											"fillColor": "#d8ffd8",
+											"font": "Arial;13;2",
+											"left": 349,
+											"top": 314,
+											"width": 253,
+											"height": 13,
+											"text": "+RemoveFirst(out value: V, out ok: bool)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGaalwq4BOhFC8=",
+											"_parent": {
+												"$ref": "AAAAAAGUFFA4JvvhHWo="
+											},
+											"model": {
+												"$ref": "AAAAAAGMwKPSoNDtgRw="
+											},
+											"fillColor": "#d8ffd8",
+											"font": "Arial;13;2",
+											"left": 349,
+											"top": 329,
+											"width": 253,
+											"height": 13,
+											"text": "+RemoveAll()",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGaalwYMxOUQbI=",
+											"_parent": {
+												"$ref": "AAAAAAGUFFA4JvvhHWo="
+											},
+											"model": {
+												"$ref": "AAAAAAGXW3+25L+Kp5A="
+											},
+											"fillColor": "#d8ffd8",
+											"font": "Arial;13;2",
+											"left": 349,
+											"top": 344,
+											"width": 253,
+											"height": 13,
+											"text": "+CloseChannel()",
 											"horizontalAlignment": 0
 										}
 									],
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": 224,
+									"left": 344,
 									"top": 264,
-									"width": 239,
-									"height": 38
+									"width": 263,
+									"height": 98
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -14431,7 +13916,7 @@
 									"visible": false,
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": -154,
+									"left": -34,
 									"top": -38,
 									"width": 10,
 									"height": 10
@@ -14457,9 +13942,9 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;0",
-											"left": 432.9384765625,
+											"left": 574.6279296875,
 											"top": 213,
-											"width": 34.0615234375,
+											"width": 36.3720703125,
 											"height": 13,
 											"text": "V: any",
 											"horizontalAlignment": 0
@@ -14467,19 +13952,19 @@
 									],
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": 427.9384765625,
+									"left": 569.6279296875,
 									"top": 208,
-									"width": 44.0615234375,
+									"width": 46.3720703125,
 									"height": 23
 								}
 							],
 							"fillColor": "#d8ffd8",
 							"font": "Arial;13;0",
 							"containerChangeable": true,
-							"left": 224,
+							"left": 344,
 							"top": 208,
-							"width": 249,
-							"height": 94,
+							"width": 273,
+							"height": 154,
 							"stereotypeDisplay": "decoration-label",
 							"nameCompartment": {
 								"$ref": "AAAAAAGUFFA4JvvbbMo="
@@ -14519,8 +14004,8 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": 345,
-									"top": 320,
+									"left": 306,
+									"top": 295,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 15,
@@ -14540,8 +14025,8 @@
 									},
 									"visible": null,
 									"font": "Arial;13;0",
-									"left": 360,
-									"top": 320,
+									"left": 306,
+									"top": 310,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 30,
@@ -14561,8 +14046,8 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": 316,
-									"top": 321,
+									"left": 307,
+									"top": 265,
 									"height": 13,
 									"alpha": -1.5707963267948966,
 									"distance": 15,
@@ -14579,7 +14064,7 @@
 							"tail": {
 								"$ref": "AAAAAAGUFFA4Jvvag74="
 							},
-							"points": "331:301;331:353",
+							"points": "344:286;270:286",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGUFFFXkvwSS1I="
@@ -14589,99 +14074,6 @@
 							},
 							"propertyLabel": {
 								"$ref": "AAAAAAGUFFFXkvwUtpw="
-							}
-						},
-						{
-							"_type": "UMLInterfaceRealizationView",
-							"_id": "AAAAAAGUFFFc8/wi+fY=",
-							"_parent": {
-								"$ref": "AAAAAAGMeZuwQFK6h84="
-							},
-							"model": {
-								"$ref": "AAAAAAGUFFFc8vwhiwc="
-							},
-							"subViews": [
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGUFFFc8/wjw8Y=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFFc8/wi+fY="
-									},
-									"model": {
-										"$ref": "AAAAAAGUFFFc8vwhiwc="
-									},
-									"visible": false,
-									"font": "Arial;13;0",
-									"left": 504,
-									"top": 251,
-									"height": 13,
-									"alpha": 1.5707963267948966,
-									"distance": 15,
-									"hostEdge": {
-										"$ref": "AAAAAAGUFFFc8/wi+fY="
-									},
-									"edgePosition": 1
-								},
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGUFFFc8/wkO8I=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFFc8/wi+fY="
-									},
-									"model": {
-										"$ref": "AAAAAAGUFFFc8vwhiwc="
-									},
-									"visible": null,
-									"font": "Arial;13;0",
-									"left": 504,
-									"top": 236,
-									"height": 13,
-									"alpha": 1.5707963267948966,
-									"distance": 30,
-									"hostEdge": {
-										"$ref": "AAAAAAGUFFFc8/wi+fY="
-									},
-									"edgePosition": 1
-								},
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGUFFFc8/wlP14=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFFc8/wi+fY="
-									},
-									"model": {
-										"$ref": "AAAAAAGUFFFc8vwhiwc="
-									},
-									"visible": false,
-									"font": "Arial;13;0",
-									"left": 504,
-									"top": 281,
-									"height": 13,
-									"alpha": -1.5707963267948966,
-									"distance": 15,
-									"hostEdge": {
-										"$ref": "AAAAAAGUFFFc8/wi+fY="
-									},
-									"edgePosition": 1
-								}
-							],
-							"font": "Arial;13;0",
-							"head": {
-								"$ref": "AAAAAAGMvVwgIK3deLw="
-							},
-							"tail": {
-								"$ref": "AAAAAAGUFFA4Jvvag74="
-							},
-							"points": "472:272;536:272",
-							"showVisibility": true,
-							"nameLabel": {
-								"$ref": "AAAAAAGUFFFc8/wjw8Y="
-							},
-							"stereotypeLabel": {
-								"$ref": "AAAAAAGUFFFc8/wkO8I="
-							},
-							"propertyLabel": {
-								"$ref": "AAAAAAGUFFFc8/wlP14="
 							}
 						},
 						{
@@ -14712,7 +14104,7 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
-											"left": 141,
+											"left": 277,
 											"top": 39,
 											"width": 383,
 											"height": 13,
@@ -14726,7 +14118,7 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;3",
-											"left": 141,
+											"left": 277,
 											"top": 54,
 											"width": 383,
 											"height": 13,
@@ -14741,7 +14133,7 @@
 											"visible": false,
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
-											"left": 228,
+											"left": 500,
 											"top": -771,
 											"width": 176.99169921875,
 											"height": 13,
@@ -14756,7 +14148,7 @@
 											"visible": false,
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
-											"left": 228,
+											"left": 500,
 											"top": -771,
 											"height": 13,
 											"horizontalAlignment": 1
@@ -14764,7 +14156,7 @@
 									],
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 136,
+									"left": 272,
 									"top": 34,
 									"width": 393,
 									"height": 38,
@@ -14793,7 +14185,7 @@
 									"visible": false,
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 21,
+									"left": 157,
 									"top": -549,
 									"width": 10,
 									"height": 10
@@ -14819,7 +14211,7 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;2",
-											"left": 141,
+											"left": 277,
 											"top": 77,
 											"width": 397,
 											"height": 13,
@@ -14838,7 +14230,7 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;2",
-											"left": 141,
+											"left": 277,
 											"top": 92,
 											"width": 397,
 											"height": 13,
@@ -14857,7 +14249,7 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;2",
-											"left": 141,
+											"left": 277,
 											"top": 107,
 											"width": 397,
 											"height": 13,
@@ -14876,7 +14268,7 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;2",
-											"left": 141,
+											"left": 277,
 											"top": 122,
 											"width": 397,
 											"height": 13,
@@ -14896,7 +14288,7 @@
 											"visible": false,
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;2",
-											"left": 69,
+											"left": 341,
 											"top": 137,
 											"width": 525,
 											"height": 13,
@@ -14916,7 +14308,7 @@
 											"visible": false,
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;2",
-											"left": 69,
+											"left": 341,
 											"top": 137,
 											"width": 525,
 											"height": 13,
@@ -14936,7 +14328,7 @@
 											"visible": false,
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;2",
-											"left": 69,
+											"left": 341,
 											"top": 137,
 											"width": 525,
 											"height": 13,
@@ -14947,7 +14339,7 @@
 									],
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 136,
+									"left": 272,
 									"top": 72,
 									"width": 407,
 									"height": 68
@@ -14964,7 +14356,7 @@
 									"visible": false,
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 21,
+									"left": 157,
 									"top": -549,
 									"width": 10,
 									"height": 10
@@ -14990,9 +14382,9 @@
 											},
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
-											"left": 512.9384765625,
+											"left": 646.6279296875,
 											"top": 21,
-											"width": 34.0615234375,
+											"width": 36.3720703125,
 											"height": 13,
 											"text": "V: any",
 											"horizontalAlignment": 0
@@ -15000,16 +14392,16 @@
 									],
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
-									"left": 507.9384765625,
+									"left": 641.6279296875,
 									"top": 16,
-									"width": 44.0615234375,
+									"width": 46.3720703125,
 									"height": 23
 								}
 							],
 							"fillColor": "#d8f2ff",
 							"font": "Arial;13;0",
 							"containerChangeable": true,
-							"left": 136,
+							"left": 272,
 							"top": 16,
 							"width": 417,
 							"height": 129,
@@ -15051,7 +14443,7 @@
 										"$ref": "AAAAAAGUFUNqQypTLpw="
 									},
 									"font": "Arial;13;0",
-									"left": 351,
+									"left": 487,
 									"top": 169,
 									"width": 108.75439453125,
 									"height": 13,
@@ -15074,7 +14466,7 @@
 									},
 									"visible": null,
 									"font": "Arial;13;0",
-									"left": 373,
+									"left": 509,
 									"top": 169,
 									"height": 13,
 									"alpha": 1.5707963267948966,
@@ -15095,7 +14487,7 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": 329,
+									"left": 465,
 									"top": 170,
 									"height": 13,
 									"alpha": -1.5707963267948966,
@@ -15116,7 +14508,7 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": 359,
+									"left": 495,
 									"top": 163,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -15137,7 +14529,7 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": 372,
+									"left": 508,
 									"top": 166,
 									"height": 13,
 									"alpha": 0.7853981633974483,
@@ -15158,7 +14550,7 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": 331,
+									"left": 467,
 									"top": 159,
 									"height": 13,
 									"alpha": -0.5235987755982988,
@@ -15179,7 +14571,7 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": 359,
+									"left": 495,
 									"top": 176,
 									"height": 13,
 									"alpha": -0.5235987755982988,
@@ -15199,7 +14591,7 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": 372,
+									"left": 508,
 									"top": 173,
 									"height": 13,
 									"alpha": -0.7853981633974483,
@@ -15218,7 +14610,7 @@
 										"$ref": "AAAAAAGUFUNqQypVptA="
 									},
 									"font": "Arial;13;0",
-									"left": 327,
+									"left": 463,
 									"top": 200,
 									"width": 6.5,
 									"height": 13,
@@ -15240,7 +14632,7 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": -56,
+									"left": 80,
 									"width": 10,
 									"height": 10
 								},
@@ -15255,7 +14647,7 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": -56,
+									"left": 80,
 									"width": 10,
 									"height": 10
 								}
@@ -15267,7 +14659,7 @@
 							"tail": {
 								"$ref": "AAAAAAGUFUGGOCnt9nM="
 							},
-							"points": "344:144;344:208",
+							"points": "480:144;480:208",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGUFUNqRCpY7IY="
@@ -15332,8 +14724,8 @@
 											},
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
-											"left": 234,
-											"top": 376,
+											"left": 69,
+											"top": 248,
 											"width": 172.537109375,
 											"height": 13,
 											"text": "«interface»"
@@ -15346,8 +14738,8 @@
 											},
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;3",
-											"left": 234,
-											"top": 391,
+											"left": 69,
+											"top": 263,
 											"width": 172.537109375,
 											"height": 13,
 											"text": "Sequential[V]"
@@ -15361,8 +14753,8 @@
 											"visible": false,
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
-											"left": -859,
-											"top": 979,
+											"left": -1189,
+											"top": 723,
 											"width": 176.99169921875,
 											"height": 13,
 											"text": "(from Collections Class Model)"
@@ -15376,16 +14768,16 @@
 											"visible": false,
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
-											"left": -859,
-											"top": 979,
+											"left": -1189,
+											"top": 723,
 											"height": 13,
 											"horizontalAlignment": 1
 										}
 									],
 									"fillColor": "#e2e2e2",
 									"font": "Arial;13;0",
-									"left": 229,
-									"top": 371,
+									"left": 64,
+									"top": 243,
 									"width": 182.537109375,
 									"height": 38,
 									"stereotypeLabel": {
@@ -15413,8 +14805,8 @@
 									"visible": false,
 									"fillColor": "#e2e2e2",
 									"font": "Arial;13;0",
-									"left": -311,
-									"top": 254,
+									"left": -476,
+									"top": 126,
 									"width": 10,
 									"height": 10
 								},
@@ -15439,8 +14831,8 @@
 											},
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;2",
-											"left": 234,
-											"top": 414,
+											"left": 69,
+											"top": 286,
 											"width": 186.537109375,
 											"height": 13,
 											"text": "+IsEmpty(): bool",
@@ -15457,8 +14849,8 @@
 											},
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;2",
-											"left": 234,
-											"top": 429,
+											"left": 69,
+											"top": 301,
 											"width": 186.537109375,
 											"height": 13,
 											"text": "+GetSize(): uint",
@@ -15475,8 +14867,8 @@
 											},
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;2",
-											"left": 234,
-											"top": 444,
+											"left": 69,
+											"top": 316,
 											"width": 186.537109375,
 											"height": 13,
 											"text": "+AsArray(): [ ]V",
@@ -15493,8 +14885,8 @@
 											},
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;2",
-											"left": 234,
-											"top": 459,
+											"left": 69,
+											"top": 331,
 											"width": 186.537109375,
 											"height": 13,
 											"text": "+GetIterator(): Ratcheted[V]",
@@ -15503,8 +14895,8 @@
 									],
 									"fillColor": "#e2e2e2",
 									"font": "Arial;13;0",
-									"left": 229,
-									"top": 409,
+									"left": 64,
+									"top": 281,
 									"width": 196.537109375,
 									"height": 68
 								},
@@ -15520,8 +14912,8 @@
 									"visible": false,
 									"fillColor": "#e2e2e2",
 									"font": "Arial;13;0",
-									"left": -311,
-									"top": 254,
+									"left": -476,
+									"top": 126,
 									"width": 10,
 									"height": 10
 								},
@@ -15546,9 +14938,9 @@
 											},
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
-											"left": 395.4755859375,
-											"top": 358,
-											"width": 34.0615234375,
+											"left": 228.1650390625,
+											"top": 230,
+											"width": 36.3720703125,
 											"height": 13,
 											"text": "V: any",
 											"horizontalAlignment": 0
@@ -15556,17 +14948,17 @@
 									],
 									"fillColor": "#e2e2e2",
 									"font": "Arial;13;0",
-									"left": 390.4755859375,
-									"top": 353,
-									"width": 44.0615234375,
+									"left": 223.1650390625,
+									"top": 225,
+									"width": 46.3720703125,
 									"height": 23
 								}
 							],
 							"fillColor": "#e2e2e2",
 							"font": "Arial;13;0",
 							"containerChangeable": true,
-							"left": 229,
-							"top": 353,
+							"left": 64,
+							"top": 225,
 							"width": 206.537109375,
 							"height": 124,
 							"stereotypeDisplay": "decoration-label",
@@ -15615,8 +15007,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;0",
-											"left": 541,
-											"top": 375,
+											"left": 53,
+											"top": 431,
 											"width": 196.3662109375,
 											"height": 13,
 											"text": "«interface»"
@@ -15629,8 +15021,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;3",
-											"left": 541,
-											"top": 390,
+											"left": 53,
+											"top": 446,
 											"width": 196.3662109375,
 											"height": 13,
 											"text": "Ratcheted[V]"
@@ -15644,8 +15036,8 @@
 											"visible": false,
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;0",
-											"left": 711,
-											"top": 587,
+											"left": -265,
+											"top": 699,
 											"width": 153.8798828125,
 											"height": 13,
 											"text": "(from Agents Class Model)"
@@ -15659,16 +15051,16 @@
 											"visible": false,
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;0",
-											"left": 577,
-											"top": -107,
+											"left": -399,
+											"top": 5,
 											"height": 13,
 											"horizontalAlignment": 1
 										}
 									],
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": 536,
-									"top": 370,
+									"left": 48,
+									"top": 426,
 									"width": 206.3662109375,
 									"height": 38,
 									"stereotypeLabel": {
@@ -15696,8 +15088,8 @@
 									"visible": false,
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": 407,
-									"top": -289,
+									"left": -81,
+									"top": -233,
 									"width": 10,
 									"height": 10
 								},
@@ -15722,8 +15114,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 541,
-											"top": 413,
+											"left": 53,
+											"top": 469,
 											"width": 210.3662109375,
 											"height": 13,
 											"text": "+IsEmpty(): bool",
@@ -15740,8 +15132,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 541,
-											"top": 428,
+											"left": 53,
+											"top": 484,
 											"width": 210.3662109375,
 											"height": 13,
 											"text": "+HasPrevious(): bool",
@@ -15758,8 +15150,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 541,
-											"top": 443,
+											"left": 53,
+											"top": 499,
 											"width": 210.3662109375,
 											"height": 13,
 											"text": "+GetPrevious(): V",
@@ -15776,8 +15168,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 541,
-											"top": 458,
+											"left": 53,
+											"top": 514,
 											"width": 210.3662109375,
 											"height": 13,
 											"text": "+HasNext(): bool",
@@ -15794,8 +15186,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 541,
-											"top": 473,
+											"left": 53,
+											"top": 529,
 											"width": 210.3662109375,
 											"height": 13,
 											"text": "+GetNext(): V",
@@ -15812,8 +15204,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 541,
-											"top": 488,
+											"left": 53,
+											"top": 544,
 											"width": 210.3662109375,
 											"height": 13,
 											"text": "+GetSize(): uint",
@@ -15830,8 +15222,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 541,
-											"top": 503,
+											"left": 53,
+											"top": 559,
 											"width": 210.3662109375,
 											"height": 13,
 											"text": "+GetSlot(): uint",
@@ -15848,8 +15240,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 541,
-											"top": 518,
+											"left": 53,
+											"top": 574,
 											"width": 210.3662109375,
 											"height": 13,
 											"text": "+SetSlot(slot: uint)",
@@ -15866,8 +15258,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 541,
-											"top": 533,
+											"left": 53,
+											"top": 589,
 											"width": 210.3662109375,
 											"height": 13,
 											"text": "+ToStart()",
@@ -15884,8 +15276,8 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;2",
-											"left": 541,
-											"top": 548,
+											"left": 53,
+											"top": 604,
 											"width": 210.3662109375,
 											"height": 13,
 											"text": "+ToEnd()",
@@ -15894,8 +15286,8 @@
 									],
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": 536,
-									"top": 408,
+									"left": 48,
+									"top": 464,
 									"width": 220.3662109375,
 									"height": 158
 								},
@@ -15911,8 +15303,8 @@
 									"visible": false,
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": 407,
-									"top": -289,
+									"left": -81,
+									"top": -233,
 									"width": 10,
 									"height": 10
 								},
@@ -15937,9 +15329,9 @@
 											},
 											"fillColor": "#d8ffd8",
 											"font": "Arial;13;0",
-											"left": 726.3046875,
-											"top": 357,
-											"width": 34.0615234375,
+											"left": 235.994140625,
+											"top": 413,
+											"width": 36.3720703125,
 											"height": 13,
 											"text": "V: any",
 											"horizontalAlignment": 0
@@ -15947,17 +15339,17 @@
 									],
 									"fillColor": "#d8ffd8",
 									"font": "Arial;13;0",
-									"left": 721.3046875,
-									"top": 352,
-									"width": 44.0615234375,
+									"left": 230.994140625,
+									"top": 408,
+									"width": 46.3720703125,
 									"height": 23
 								}
 							],
 							"fillColor": "#d8ffd8",
 							"font": "Arial;13;0",
 							"containerChangeable": true,
-							"left": 536,
-							"top": 352,
+							"left": 48,
+							"top": 408,
 							"width": 230.3662109375,
 							"height": 217,
 							"stereotypeDisplay": "decoration-label",
@@ -15998,12 +15390,12 @@
 										"$ref": "AAAAAAGXewfZVjbFB/M="
 									},
 									"font": "Arial;13;0",
-									"left": 440,
-									"top": 431,
+									"left": 168,
+									"top": 368,
 									"width": 75.54345703125,
 									"height": 13,
-									"alpha": -4.083593288564108,
-									"distance": 13.601470508735444,
+									"alpha": 1.6594518557307687,
+									"distance": 45.17742799230607,
 									"hostEdge": {
 										"$ref": "AAAAAAGXewfZVzbHAF4="
 									},
@@ -16021,8 +15413,8 @@
 									},
 									"visible": null,
 									"font": "Arial;13;0",
-									"left": 485,
-									"top": 413,
+									"left": 189,
+									"top": 371,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 30,
@@ -16042,8 +15434,8 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": 485,
-									"top": 458,
+									"left": 145,
+									"top": 372,
 									"height": 13,
 									"alpha": -1.5707963267948966,
 									"distance": 15,
@@ -16060,7 +15452,7 @@
 							"tail": {
 								"$ref": "AAAAAAGXeo/hSuBHoG8="
 							},
-							"points": "435:449;536:449",
+							"points": "160:348;160:408",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGXewfZVzbI8tU="
@@ -16073,200 +15465,6 @@
 							}
 						}
 					]
-				},
-				{
-					"_type": "UMLInterface",
-					"_id": "AAAAAAGMvVkIYa1My8o=",
-					"_parent": {
-						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
-					},
-					"name": "Fifo[V]",
-					"templateParameters": [
-						{
-							"_type": "UMLTemplateParameter",
-							"_id": "AAAAAAGMvVqBC62QyfI=",
-							"_parent": {
-								"$ref": "AAAAAAGMvVkIYa1My8o="
-							},
-							"name": "V",
-							"parameterType": "any",
-							"defaultValue": ""
-						}
-					],
-					"operations": [
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGMvVluKa1SUF4=",
-							"_parent": {
-								"$ref": "AAAAAAGMvVkIYa1My8o="
-							},
-							"name": "AddValue",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGMvVluKa1T4fQ=",
-									"_parent": {
-										"$ref": "AAAAAAGMvVluKa1SUF4="
-									},
-									"name": "value",
-									"type": {
-										"$ref": "AAAAAAGMvVqBC62QyfI="
-									}
-								}
-							],
-							"isAbstract": true
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGMwKPSoNDtgRw=",
-							"_parent": {
-								"$ref": "AAAAAAGMvVkIYa1My8o="
-							},
-							"name": "RemoveAll",
-							"isAbstract": true
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGTwX6z9i6lRuA=",
-							"_parent": {
-								"$ref": "AAAAAAGMvVkIYa1My8o="
-							},
-							"name": "RemoveFirst",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGTwX6z9i6mJUM=",
-									"_parent": {
-										"$ref": "AAAAAAGTwX6z9i6lRuA="
-									},
-									"name": "value",
-									"type": {
-										"$ref": "AAAAAAGMvVqBC62QyfI="
-									},
-									"direction": "out"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGTwX6z9i6nsr8=",
-									"_parent": {
-										"$ref": "AAAAAAGTwX6z9i6lRuA="
-									},
-									"name": "ok",
-									"type": "bool",
-									"direction": "out"
-								}
-							],
-							"isAbstract": true
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGXW3+25L+Kp5A=",
-							"_parent": {
-								"$ref": "AAAAAAGMvVkIYa1My8o="
-							},
-							"name": "CloseChannel",
-							"isAbstract": true
-						}
-					],
-					"isAbstract": true
-				},
-				{
-					"_type": "UMLInterface",
-					"_id": "AAAAAAGTwXWVUEawY2w=",
-					"_parent": {
-						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
-					},
-					"name": "Lifo[V]",
-					"templateParameters": [
-						{
-							"_type": "UMLTemplateParameter",
-							"_id": "AAAAAAGTwXWVUEaxhO0=",
-							"_parent": {
-								"$ref": "AAAAAAGTwXWVUEawY2w="
-							},
-							"name": "V",
-							"parameterType": "any",
-							"defaultValue": ""
-						}
-					],
-					"operations": [
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGTwXWVUEaynjA=",
-							"_parent": {
-								"$ref": "AAAAAAGTwXWVUEawY2w="
-							},
-							"name": "AddValue",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGTwXWVUEazy/M=",
-									"_parent": {
-										"$ref": "AAAAAAGTwXWVUEaynjA="
-									},
-									"name": "value",
-									"type": {
-										"$ref": "AAAAAAGTwXWVUEaxhO0="
-									}
-								}
-							],
-							"isAbstract": true
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGYhE6UCAukX54=",
-							"_parent": {
-								"$ref": "AAAAAAGTwXWVUEawY2w="
-							},
-							"name": "GetLast",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGYhE6UCAul2YY=",
-									"_parent": {
-										"$ref": "AAAAAAGYhE6UCAukX54="
-									},
-									"type": {
-										"$ref": "AAAAAAGMvVqBC62QyfI="
-									},
-									"direction": "return"
-								}
-							],
-							"isAbstract": true
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGTwXcfUkbm7lA=",
-							"_parent": {
-								"$ref": "AAAAAAGTwXWVUEawY2w="
-							},
-							"name": "RemoveLast",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGTwXcfUkbnVNY=",
-									"_parent": {
-										"$ref": "AAAAAAGTwXcfUkbm7lA="
-									},
-									"type": {
-										"$ref": "AAAAAAGMvVqBC62QyfI="
-									},
-									"direction": "return"
-								}
-							],
-							"isAbstract": true
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGTwXWVUEa0rjo=",
-							"_parent": {
-								"$ref": "AAAAAAGTwXWVUEawY2w="
-							},
-							"name": "RemoveAll",
-							"isAbstract": true
-						}
-					],
-					"isAbstract": true
 				},
 				{
 					"_type": "UMLInterface",
@@ -20720,19 +19918,6 @@
 							"target": {
 								"$ref": "AAAAAAGMeKRarATdW0M="
 							}
-						},
-						{
-							"_type": "UMLInterfaceRealization",
-							"_id": "AAAAAAGUFE1tEvvBCPM=",
-							"_parent": {
-								"$ref": "AAAAAAGUE98e7FnkSss="
-							},
-							"source": {
-								"$ref": "AAAAAAGUE98e7FnkSss="
-							},
-							"target": {
-								"$ref": "AAAAAAGTwXWVUEawY2w="
-							}
 						}
 					],
 					"templateParameters": [
@@ -20788,6 +19973,81 @@
 									"direction": "return"
 								}
 							],
+							"isAbstract": true
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGTwXWVUEaynjA=",
+							"_parent": {
+								"$ref": "AAAAAAGUE98e7FnkSss="
+							},
+							"name": "AddValue",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGTwXWVUEazy/M=",
+									"_parent": {
+										"$ref": "AAAAAAGTwXWVUEaynjA="
+									},
+									"name": "value",
+									"type": {
+										"$ref": "AAAAAAGTwXWVUEaxhO0="
+									}
+								}
+							],
+							"isAbstract": true
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGYhE6UCAukX54=",
+							"_parent": {
+								"$ref": "AAAAAAGUE98e7FnkSss="
+							},
+							"name": "GetLast",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGYhE6UCAul2YY=",
+									"_parent": {
+										"$ref": "AAAAAAGYhE6UCAukX54="
+									},
+									"type": {
+										"$ref": "AAAAAAGMvVqBC62QyfI="
+									},
+									"direction": "return"
+								}
+							],
+							"isAbstract": true
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGTwXcfUkbm7lA=",
+							"_parent": {
+								"$ref": "AAAAAAGUE98e7FnkSss="
+							},
+							"name": "RemoveLast",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGTwXcfUkbnVNY=",
+									"_parent": {
+										"$ref": "AAAAAAGTwXcfUkbm7lA="
+									},
+									"type": {
+										"$ref": "AAAAAAGMvVqBC62QyfI="
+									},
+									"direction": "return"
+								}
+							],
+							"isAbstract": true
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGTwXWVUEa0rjo=",
+							"_parent": {
+								"$ref": "AAAAAAGUE98e7FnkSss="
+							},
+							"name": "RemoveAll",
 							"isAbstract": true
 						}
 					],
@@ -21136,19 +20396,6 @@
 							"target": {
 								"$ref": "AAAAAAGMeKRarATdW0M="
 							}
-						},
-						{
-							"_type": "UMLInterfaceRealization",
-							"_id": "AAAAAAGUFFFc8vwhiwc=",
-							"_parent": {
-								"$ref": "AAAAAAGUE+aRql5G7qY="
-							},
-							"source": {
-								"$ref": "AAAAAAGUE+aRql5G7qY="
-							},
-							"target": {
-								"$ref": "AAAAAAGMvVkIYa1My8o="
-							}
 						}
 					],
 					"templateParameters": [
@@ -21204,6 +20451,79 @@
 									"direction": "return"
 								}
 							],
+							"isAbstract": true
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGMvVluKa1SUF4=",
+							"_parent": {
+								"$ref": "AAAAAAGUE+aRql5G7qY="
+							},
+							"name": "AddValue",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGMvVluKa1T4fQ=",
+									"_parent": {
+										"$ref": "AAAAAAGMvVluKa1SUF4="
+									},
+									"name": "value",
+									"type": {
+										"$ref": "AAAAAAGMvVqBC62QyfI="
+									}
+								}
+							],
+							"isAbstract": true
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGTwX6z9i6lRuA=",
+							"_parent": {
+								"$ref": "AAAAAAGUE+aRql5G7qY="
+							},
+							"name": "RemoveFirst",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGTwX6z9i6mJUM=",
+									"_parent": {
+										"$ref": "AAAAAAGTwX6z9i6lRuA="
+									},
+									"name": "value",
+									"type": {
+										"$ref": "AAAAAAGMvVqBC62QyfI="
+									},
+									"direction": "out"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGTwX6z9i6nsr8=",
+									"_parent": {
+										"$ref": "AAAAAAGTwX6z9i6lRuA="
+									},
+									"name": "ok",
+									"type": "bool",
+									"direction": "out"
+								}
+							],
+							"isAbstract": true
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGMwKPSoNDtgRw=",
+							"_parent": {
+								"$ref": "AAAAAAGUE+aRql5G7qY="
+							},
+							"name": "RemoveAll",
+							"isAbstract": true
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGXW3+25L+Kp5A=",
+							"_parent": {
+								"$ref": "AAAAAAGUE+aRql5G7qY="
+							},
+							"name": "CloseChannel",
 							"isAbstract": true
 						}
 					],
